@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="aider-bot logo" width="420">
+  <img src="assets/logo.jpg" alt="aider-bot logo" width="420">
 </p>
 
 <h3 align="center">Autonomous AI Coding Assistant for GitHub Issues & Pull Requests</h3>
