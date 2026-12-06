@@ -4,20 +4,15 @@
 
 <h3 align="center">Autonomous AI Coding Assistant for GitHub Issues & Pull Requests</h3>
 
-<p align="center">
-  <a href="https://github.com">
-    <img src="https://github.com" alt="CI Build">
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="Release">
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="License">
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="Wiki">
-  </a>
-</p>
+<div align="center">
+
+[![CI Build](https://github.com)](https://github.com)
+[![Release](https://shields.io)]([https://github.com](ht/img.shields.io/github/actions/workflow/status/KhatibDeveloper/aider-bot/ci.ymltps:/
+)
+[![License](https://shields.io)]([https://github.com](https://img.shields.io/github/license/KhatibDeveloper/aider-bot
+))
+
+</div>
 
 <p align="center">
   <a href="#getting-started">Getting Started</a> •
