@@ -6,7 +6,8 @@
 
 <div align="center">
 
-[![CI Build](https://github.com)](https://github.com)
+[![CI Build](https://img.shields.io/github/v/release/KhatibDeveloper/aider-bot
+)
 [![Release](https://img.shields.io/github/actions/workflow/status/KhatibDeveloper/aider-bot/ci.yml
 )
 [![License](https://img.shields.io/github/license/KhatibDeveloper/aider-bot)
