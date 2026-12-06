@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com">
-    <img src="https://shields.io" alt="CI Build">
+    <img src="https://github.com" alt="CI Build">
   </a>
   <a href="https://github.com">
     <img src="https://shields.io" alt="Release">
